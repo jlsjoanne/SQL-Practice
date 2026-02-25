@@ -1,4 +1,4 @@
-USE pubs;
+--USE pubs;
 
 /*1. .請列出所有員工名稱、職稱、所屬出版社 */
 --SELECT CONCAT(E.fname,' ',E.lname) '員工名稱', J.job_desc '職稱', P.pub_name '所屬出版社'
